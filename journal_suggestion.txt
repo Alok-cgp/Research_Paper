@@ -1,0 +1,107 @@
+JOURNAL SUGGESTIONS FOR PUBLICATION (5 Journals)
+================================================================================
+PRIORITY RANKING:
+  ★★★ = First Priority (Submit here first)
+  ★★  = Second Priority
+  ★   = Backup option
+================================================================================
+
+1. Journal Name    : IEEE Access
+   Quartile        : Q2 (SCI / Scopus Indexed)
+   Publisher        : IEEE
+   ISSN             : 2169-3536
+   Approx APC       : ~$1,950 (Open Access, mandatory)
+   Impact Factor    : 3.9 (2024)
+   Acceptance Rate  : ~30-40%
+   Review Time      : 4-8 weeks (fast review cycle)
+   Priority         : ★★★ (FIRST PRIORITY — fast, cost-effective, high visibility)
+   Why Suitable     : Broad scope covering deep learning, IoT security, and network
+                      intrusion detection. Fast review cycle and high citation count.
+                      Many IDS papers published here.
+   References Used  : Refs [5], [11], [24] in our reference list are from IEEE Access.
+
+--------------------------------------------------------------------------------
+
+2. Journal Name    : Computers & Security (Elsevier)
+   Quartile        : Q2 (SCI / Scopus Indexed)
+   Publisher        : Elsevier
+   ISSN             : 0167-4048
+   Approx APC       : $0 (Subscription model) / ~$3,150 (if OA option selected)
+   Impact Factor    : 5.6 (2024)
+   Acceptance Rate  : ~15-20%
+   Review Time      : 8-14 weeks
+   Priority         : ★★ (Second priority — prestigious, fits topic perfectly)
+   Why Suitable     : Top-tier cybersecurity journal. Directly aligned with our IDS
+                      research. Publishing here would add high credibility.
+   References Used  : Ref [26] is from Computers & Security.
+
+--------------------------------------------------------------------------------
+
+3. Journal Name    : Journal of Network and Computer Applications (Elsevier)
+   Quartile        : Q2 (SCI / Scopus Indexed)
+   Publisher        : Elsevier
+   ISSN             : 1084-8045
+   Approx APC       : $0 (Subscription) / ~$3,390 (OA option)
+   Impact Factor    : 8.7 (2024)
+   Acceptance Rate  : ~15-25%
+   Review Time      : 10-16 weeks
+   Priority         : ★★ (Second priority — high IF, competitive)
+   Why Suitable     : Focuses on network protocols, services, and security. Ideal for
+                      NSL-KDD-based IDS research. High impact factor adds value.
+   References Used  : Ref [13] is from this journal category.
+
+--------------------------------------------------------------------------------
+
+4. Journal Name    : Security and Communication Networks (Wiley/Hindawi)
+   Quartile        : Q3 (Scopus Indexed)
+   Publisher        : Wiley (Hindawi imprint)
+   ISSN             : 1939-0114
+   Approx APC       : ~$2,400 (Open Access)
+   Impact Factor    : 1.7 (2024)
+   Acceptance Rate  : ~35-45%
+   Review Time      : 4-8 weeks
+   Priority         : ★ (Backup — easier acceptance, moderate prestige)
+   Why Suitable     : Broad scope covering communication network security. Good for
+                      initial publication if Q2 journals reject.
+   References Used  : Related to Refs [14], [16] themes.
+
+--------------------------------------------------------------------------------
+
+5. Journal Name    : International Journal of Information Security (Springer)
+   Quartile        : Q3 (SCI / Scopus Indexed)
+   Publisher        : Springer Nature
+   ISSN             : 1615-5262
+   Approx APC       : $0 (Subscription) / ~$2,990 (OA option)
+   Impact Factor    : 2.4 (2024)
+   Acceptance Rate  : ~25-35%
+   Review Time      : 8-12 weeks
+   Priority         : ★ (Backup — Springer reputation, moderate IF)
+   Why Suitable     : Reputable Springer journal with focus on practical security
+                      implementations. Good fit for our edge-deployment angle.
+   References Used  : Related to Refs [4], [23] (Springer family).
+
+================================================================================
+COST SUMMARY
+================================================================================
+| #  | Journal                          | APC (OA)  | Subscription | Priority |
+|----|----------------------------------|-----------|-------------|----------|
+| 1  | IEEE Access                      | $1,950    | N/A (OA)    | ★★★      |
+| 2  | Computers & Security             | $3,150    | $0          | ★★       |
+| 3  | J. Network & Computer Apps       | $3,390    | $0          | ★★       |
+| 4  | Security & Communication Networks| $2,400    | N/A (OA)    | ★        |
+| 5  | Int. J. Information Security     | $2,990    | $0          | ★        |
+
+Most cost-effective options: IEEE Access ($1,950 OA) or submit to subscription-based
+journals (Computers & Security, JNCA, IJIS) for $0 if OA is not required.
+
+================================================================================
+SUBMISSION STRATEGY
+================================================================================
+1. Submit first to IEEE Access (fast review, cost-effective, high visibility).
+2. If rejected, revise and submit to Computers & Security or JNCA.
+3. As a final backup, submit to Security & Communication Networks or IJIS.
+
+NOTE: Ensure the paper format matches the target journal's LaTeX/Word template
+before submission. IEEE Access uses the IEEE template; Elsevier journals use
+the Elsevier article template.
+================================================================================
